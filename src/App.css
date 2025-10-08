@@ -1,0 +1,191 @@
+.App {
+  text-align: center;
+
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+.SearchInput {
+  width: 50%;
+  padding: 1em;
+  border: 3px solid black;
+  border-radius: 999px;
+  outline: none;
+}
+
+.SearchList {
+  list-style: none;
+  margin: 0 auto;
+  width: 75%
+}
+
+.SearchImg {
+  width: 362px;
+}
+
+.SearchListItem {
+  display: block;
+  background: pink;
+  border: 1em solid blue;
+  border-radius: 20px;
+  margin: 10px 0;
+}
+
+.SearchId,
+.SearchName,
+.SearchAbility,
+.SearchAttack,
+.SearchDefense {
+  margin-top: 4px;
+  font-size: 1.5rem;
+}
+
+
+.order {
+  align-items: center;
+  margin: 10px 0;
+}
+
+
+
+
+
+
+.navbar {
+  position: sticky;
+  z-index: 999;
+  background: pink;
+  padding: 1rem 1rem;
+  align-items: center;
+}
+
+
+.navbar a {
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.navbar a.active {
+  background: white;
+}
+
+
+
+
+
+
+.grid {
+  list-style: none;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  max-width: 75%;
+}
+
+.card {
+  background: pink;
+  border: 1px solid blue;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+}
+
+.galleryImg {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  display: block;
+
+}
+
+.galleryName {
+  font-weight: 700;
+}
+
+.galleryFilters {
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+
+.galleryStats {
+  font-size: 1em;
+  margin-top: 3px;
+}
+
+
+
+
+.DetailNav {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.DetailNav a {
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: 1px solid blue;
+  background: pink;
+  color: inherit;
+}
+
+.DetailImg {
+
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.DetailTitle {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.DetailAttrs {
+  text-align: center;
+
+}
+
+.DetailAttr {
+  font-size: 1rem;
+}
